@@ -144,7 +144,7 @@ export const portfolioData = {
       category: 'Full-Stack',
       description:
         'Full-stack tour and travel booking web application enabling users to explore packages and manage bookings backed by a normalized relational database.',
-      image: '/src/assets/images/project_travelease_1795872055905.jpg',
+      image: './src/assets/images/project_travelease_1795872055905.jpg',
       stack: ['PHP', 'MySQL', 'HTML5', 'CSS3', 'JavaScript'],
       repoUrl: 'https://github.com/ak-coder958/TravelEase',
       highlights: [
@@ -162,7 +162,7 @@ export const portfolioData = {
       category: 'Full-Stack',
       description:
         'Multi-role rental housing platform supporting distinct dashboards and workflows for property owners, tenants, and administrators.',
-      image: '/src/assets/images/project_ehousing_1795872055377.jpg',
+      image: './src/assets/images/project_ehousing_1795872055377.jpg',
       stack: ['PHP', 'MySQL', 'CSS3', 'JavaScript', 'XAMPP'],
       repoUrl: 'https://github.com/ak-coder958/E-Housing',
       highlights: [
@@ -180,7 +180,7 @@ export const portfolioData = {
       category: 'Frontend / 3D',
       description:
         'Real-time WebGL refractive glass portfolio built with React Three Fiber, chromatic dispersion lighting, and dark/light glassmorphism.',
-      image: '/src/assets/images/project_glass_sculpture_1795872055715.jpg',
+      image: './src/assets/images/project_glass_sculpture_1795872055715.jpg',
       stack: ['React', 'Three.js', 'Tailwind CSS', 'Vite'],
       repoUrl: 'https://github.com/ak-coder958',
       highlights: [
