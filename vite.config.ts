@@ -5,10 +5,10 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+export default defineConfig(({mode}) => {
   return {
-    // GitHub Pages repository path
-    base: '/AK_Portfolio/',
+    // GitHub Pages repository path for production build/preview; '/' for local dev
+    base: mode === 'development' ? '/' : '/AK_Portfolio/',
 
     plugins: [
       react(),

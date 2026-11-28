@@ -17,6 +17,13 @@ const CATEGORIES: Array<'All' | ProjectCategory> = [
   'Frontend / 3D',
 ];
 
+function resolveAssetUrl(assetPath: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  const cleanPath = assetPath.replace(/^\.?\//, '');
+  return `${normalizedBase}${cleanPath}`;
+}
+
 export function Projects({
   reducedMotion,
   selectedSkill,
@@ -141,7 +148,7 @@ export function Projects({
                         </div>
                       ) : (
                         <img
-                          src={project.image}
+                          src={resolveAssetUrl(project.image)}
                           alt={`${project.title} preview`}
                           referrerPolicy="no-referrer"
                           onError={() =>
@@ -253,7 +260,7 @@ export function Projects({
             {!failedImages[previewProject.id] && (
               <div className="mt-5 aspect-video overflow-hidden rounded-2xl border border-[var(--glass-border)]">
                 <img
-                  src={previewProject.image}
+                  src={resolveAssetUrl(previewProject.image)}
                   alt={`${previewProject.title} architecture preview`}
                   referrerPolicy="no-referrer"
                   className="h-full w-full object-cover"
